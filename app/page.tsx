@@ -28,3 +28,9 @@ const Page = () => {
 }
 
 export default Page
+
+{events.map((event) => {
+
+
+  
+})}

@@ -10,7 +10,6 @@ const Navbar = () => {
                    <Image src="/icons/logo.png" alt="arrow-down" width={23} height={24} />
                <p>Dev Event</p>
             </Link>
-
         <ul>
           {navbarLinks.map((item) => (
             <li key={item.href}>
